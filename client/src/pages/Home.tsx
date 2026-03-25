@@ -16,6 +16,7 @@ import Portfolio from "@/components/Portfolio";
 import Team from "@/components/Team";
 import News from "@/components/News";
 import Contact from "@/components/Contact";
+import MopedApp from "@/components/MopedApp";
 import Footer from "@/components/Footer";
 import MediaManager from "@/components/MediaManager";
 
@@ -47,6 +48,7 @@ export default function Home() {
       <Hero />
       <About />
       <Portfolio />
+      <MopedApp />
       <Team />
       <News />
       <Contact />

@@ -59,3 +59,9 @@
 - [x] Upload Shawn Davis photo to S3 and update imageUrl in database
 - [x] Upload Antwoine Adams photo to S3 and update imageUrl in database
 - [x] Upload Rafael Searcy photo to S3 and update imageUrl in database
+
+## Brand Copy & Content Update
+- [x] Update Hero section with new Moped holding company mission copy
+- [x] Update About section with Transitional Community Connection narrative
+- [x] Add MOPED.app product section (lightweight + X-Pro vehicle lines)
+- [x] Update database seed: portfolio, news, and about content to match new brand

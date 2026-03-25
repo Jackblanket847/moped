@@ -7,16 +7,19 @@ import { useEffect, useRef } from "react";
 
 const values = [
   {
-    title: "Long-Term Vision",
-    description: "We invest with a generational horizon, prioritizing sustainable value creation over short-term returns.",
+    title: "Compliance & Knowledge",
+    description:
+      "We grow through understanding — sharing knowledge of compliance, creating wisdom inside harmony, and building fair stewardship that lifts every community we serve.",
   },
   {
-    title: "Operational Excellence",
-    description: "Our team works alongside portfolio companies to build resilient operations and world-class leadership.",
+    title: "Rental Pipeline Services",
+    description:
+      "Our Transitional Community Connection (TCC) service line delivers accessible rental pipeline solutions — bridging gaps and bearing tiding shares gladding amongst those in need.",
   },
   {
-    title: "Responsible Growth",
-    description: "We hold ourselves to the highest standards of governance, ethics, and environmental stewardship.",
+    title: "Transformative Industries",
+    description:
+      "From Technology to Real Estate to Sustainable Industries, we steward businesses built to endure — investing in people, culture, and purpose across every sector we enter.",
   },
 ];
 
@@ -58,19 +61,22 @@ export default function About() {
             <h2 className="font-display text-[#1B3A2D] text-5xl md:text-6xl font-bold italic leading-tight mb-8 fade-up stagger-1">
               A Platform Built for
               <br />
-              <span className="text-[#C9A84C]">Enduring Value</span>
+              <span className="text-[#C9A84C]">Community & Growth</span>
             </h2>
             <div className="gold-rule-left mb-8 fade-up stagger-2" />
             <p className="font-body text-[#3D3530] text-lg leading-relaxed mb-6 fade-up stagger-2">
-              Founded with a conviction that great businesses deserve patient, principled capital,
-              Moped has grown into a diversified holding platform with a presence across four continents.
-              We partner with founders and management teams who share our belief that excellence
-              and integrity are not trade-offs — they are prerequisites.
+              Moped is a global holding platform ministering service through its
+              <strong> Transitional Community Connection (TCC)</strong> — a Rental Pipeline Services
+              line designed to bridge gaps and create access. We grow knowledge of compliance,
+              creating wisdom shared inside harmony, as fair stewards bearing tiding shares
+              gladding amongst those that are poor in resource but rich in potential.
             </p>
             <p className="font-body text-[#3D3530] text-lg leading-relaxed fade-up stagger-3">
-              Our approach is fundamentally different from traditional private equity. We do not
-              operate on fund cycles or exit timelines. When we acquire a business, we intend to
-              own it for decades — investing continuously in its people, technology, and culture.
+              Our approach is rooted in purpose over profit cycles. When we acquire or partner with
+              a business, we invest continuously in its people, technology, and culture — building
+              transformative enterprises across <strong>Technology</strong>,{" "}
+              <strong>Real Estate</strong>, and <strong>Sustainable Industries</strong> that outlast
+              any single generation.
             </p>
           </div>
 
@@ -79,7 +85,7 @@ export default function About() {
             <div className="relative overflow-hidden">
               <img
                 src="https://d2xsxph8kpxj0f.cloudfront.net/310519663474704981/VfTgQF4EB6DsavPZKxzRrr/moped-about-oWXPePMecvqy3WTGJDe4bD.webp"
-                alt="Moped boardroom"
+                alt="Moped community boardroom"
                 className="w-full object-cover aspect-[4/3]"
               />
               {/* Gold corner accent */}
@@ -89,7 +95,7 @@ export default function About() {
             {/* Pull quote card */}
             <div className="absolute -bottom-8 -left-6 bg-[#1B3A2D] p-6 max-w-xs shadow-xl hidden lg:block">
               <p className="font-display text-white text-xl italic leading-snug mb-3">
-                "We build businesses that outlast us."
+                "Creating wisdom shared inside harmony."
               </p>
               <div className="w-8 h-px bg-[#C9A84C]" />
             </div>

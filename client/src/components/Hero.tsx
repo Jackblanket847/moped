@@ -52,7 +52,7 @@ export default function Hero() {
           <div className="flex items-center gap-3 mb-8">
             <div className="w-8 h-px bg-[#C9A84C]" />
             <span className="font-label text-[#C9A84C] text-xs tracking-[0.2em] uppercase">
-              Global Holding Company
+              Transitional Community Connection
             </span>
           </div>
 
@@ -62,11 +62,11 @@ export default function Hero() {
             className="font-display text-white text-6xl md:text-7xl lg:text-8xl font-bold italic leading-[1.05] mb-6"
             style={{ opacity: 0, transform: "translateY(30px)", transition: "opacity 0.7s ease, transform 0.7s ease" }}
           >
-            Building the
+            Growing
             <br />
-            <span className="text-[#C9A84C]">Future</span> of
+            <span className="text-[#C9A84C]">Wisdom</span> Through
             <br />
-            Enterprise
+            Community
           </h1>
 
           {/* Subheadline */}
@@ -75,8 +75,9 @@ export default function Hero() {
             className="font-body text-white/80 text-lg md:text-xl leading-relaxed max-w-xl mb-10"
             style={{ opacity: 0, transform: "translateY(24px)", transition: "opacity 0.7s ease, transform 0.7s ease" }}
           >
-            Moped is a global holding platform that acquires, grows, and stewards
-            transformative businesses across technology, real estate, and sustainable industries.
+            Moped is a global holding platform that acquires and stewards transformative businesses
+            across Technology, Real Estate, and Sustainable Industries — ministering service through
+            Rental Pipeline Services and sharing knowledge of compliance, wisdom, and harmony among all.
           </p>
 
           {/* CTAs */}
@@ -99,7 +100,7 @@ export default function Hero() {
             </button>
             <button
               onClick={() => {
-                const el = document.querySelector("#about");
+                const el = document.querySelector("#moped-app");
                 if (el) {
                   const top = el.getBoundingClientRect().top + window.scrollY - 80;
                   window.scrollTo({ top, behavior: "smooth" });
@@ -107,16 +108,16 @@ export default function Hero() {
               }}
               className="font-label text-sm tracking-[0.12em] uppercase border border-white/40 text-white px-8 py-4 font-semibold hover:border-[#C9A84C] hover:text-[#C9A84C] transition-colors duration-200"
             >
-              Learn More
+              MOPED.app
             </button>
           </div>
 
           {/* Stats Row */}
           <div className="mt-16 grid grid-cols-3 gap-6 max-w-lg">
             {[
-              { value: "$4.2B", label: "Assets Under Management" },
-              { value: "28+", label: "Portfolio Companies" },
-              { value: "14", label: "Countries" },
+              { value: "3", label: "Core Industries" },
+              { value: "TCC", label: "Rental Pipeline Services" },
+              { value: "50cc+", label: "Vehicle Power Range" },
             ].map((stat) => (
               <div key={stat.label}>
                 <div className="font-display text-white text-3xl font-bold">{stat.value}</div>

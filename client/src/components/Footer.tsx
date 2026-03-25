@@ -5,13 +5,20 @@
 
 const footerLinks = {
   Company: ["About", "Portfolio", "Team", "News", "Contact"],
-  Sectors: ["Technology", "Real Estate", "Energy", "Healthcare", "Consumer"],
+  Sectors: ["Technology", "Real Estate", "Sustainable Industries", "Rental Pipeline", "TCC"],
   Legal: ["Privacy Policy", "Terms of Use", "Cookie Policy"],
 };
 
 function handleNav(label: string) {
   const map: Record<string, string> = {
-    About: "#about", Portfolio: "#portfolio", Team: "#team", News: "#news", Contact: "#contact",
+    About: "#about",
+    Portfolio: "#portfolio",
+    Team: "#team",
+    News: "#news",
+    Contact: "#contact",
+    "MOPED.app": "#moped-app",
+    "Rental Pipeline": "#moped-app",
+    TCC: "#about",
   };
   const href = map[label];
   if (href) {
@@ -39,11 +46,19 @@ export default function Footer() {
                 Moped
               </span>
             </div>
-            <p className="font-body text-white/50 text-sm leading-relaxed max-w-xs mb-6">
-              A global holding platform that acquires, grows, and stewards transformative businesses
-              built to endure across generations.
+            <p className="font-body text-white/50 text-sm leading-relaxed max-w-xs mb-4">
+              A global holding platform ministering service through Transitional Community Connection —
+              growing knowledge, wisdom, and harmony across Technology, Real Estate, and Sustainable Industries.
             </p>
-            <div className="gold-rule-left max-w-[80px]" />
+            <a
+              href="https://moped.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-label text-[#C9A84C] text-xs tracking-[0.15em] uppercase hover:text-[#E2C87A] transition-colors duration-200"
+            >
+              MOPED.app →
+            </a>
+            <div className="gold-rule-left max-w-[80px] mt-6" />
           </div>
 
           {/* Links */}
@@ -77,7 +92,7 @@ export default function Footer() {
             © {new Date().getFullYear()} Moped Holdings, Inc. All rights reserved.
           </p>
           <p className="font-label text-white/20 text-xs tracking-wide">
-            New York · London · Singapore · Dubai
+            Technology · Real Estate · Sustainable Industries
           </p>
         </div>
       </div>

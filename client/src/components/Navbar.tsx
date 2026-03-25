@@ -12,6 +12,7 @@ import { Link } from "wouter";
 const navLinks = [
   { label: "About", href: "#about" },
   { label: "Portfolio", href: "#portfolio" },
+  { label: "MOPED.app", href: "#moped-app" },
   { label: "Team", href: "#team" },
   { label: "News", href: "#news" },
   { label: "Contact", href: "#contact" },
