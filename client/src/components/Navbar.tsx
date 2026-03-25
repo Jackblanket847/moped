@@ -7,6 +7,7 @@ import { Menu, X, Bell } from "lucide-react";
 import { trpc } from "@/lib/trpc";
 import { useAuth } from "@/_core/hooks/useAuth";
 import NotificationPanel from "./NotificationPanel";
+import { Link } from "wouter";
 
 const navLinks = [
   { label: "About", href: "#about" },
@@ -98,6 +99,12 @@ export default function Navbar() {
                 </button>
               )}
 
+              <Link href="/pricing">
+                <span className="font-label text-white/80 hover:text-[#C9A84C] text-xs tracking-[0.12em] uppercase transition-colors duration-200 cursor-pointer">
+                  Pricing
+                </span>
+              </Link>
+
               <button
                 onClick={() => handleNavClick("#contact")}
                 className="font-label text-xs tracking-[0.12em] uppercase bg-[#C9A84C] text-[#1B3A2D] px-5 py-2.5 font-semibold hover:bg-[#E2C87A] transition-colors duration-200"
@@ -148,6 +155,11 @@ export default function Navbar() {
                 {link.label}
               </button>
             ))}
+            <Link href="/pricing">
+              <span className="font-label text-white/80 hover:text-[#C9A84C] text-sm tracking-[0.1em] uppercase block transition-colors duration-200">
+                Pricing
+              </span>
+            </Link>
             <button
               onClick={() => handleNavClick("#contact")}
               className="font-label text-xs tracking-[0.12em] uppercase bg-[#C9A84C] text-[#1B3A2D] px-5 py-3 font-semibold hover:bg-[#E2C87A] transition-colors duration-200 text-left mt-2"

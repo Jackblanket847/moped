@@ -2,6 +2,7 @@ import { COOKIE_NAME } from "@shared/const";
 import { getSessionCookieOptions } from "./_core/cookies";
 import { systemRouter } from "./_core/systemRouter";
 import { adminProcedure, publicProcedure, protectedProcedure, router } from "./_core/trpc";
+import { paymentRouter } from "./routers/payment";
 import { getDb } from "./db";
 import { notifyOwner } from "./_core/notification";
 import { storagePut, storageGet } from "./storage";
@@ -443,6 +444,7 @@ export const appRouter = router({
   storage: storageRouter,
   contact: contactRouter,
   seed: seedRouter,
+  payment: paymentRouter,
 });
 
 export type AppRouter = typeof appRouter;

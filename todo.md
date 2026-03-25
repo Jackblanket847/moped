@@ -38,3 +38,14 @@
 - [x] Seed script execution
 - [x] Final UI polish and responsive checks
 - [x] Checkpoint and delivery
+
+## Stripe Payments
+- [x] Enable Stripe feature scaffold
+- [x] Add Stripe API keys (publishable + secret + webhook secret)
+- [x] Extend DB schema: orders and subscriptions tables
+- [x] tRPC router: create checkout session, manage subscriptions
+- [x] Stripe webhook handler for payment events
+- [x] Pricing page with product/plan cards
+- [x] Checkout flow with Stripe redirect (hosted checkout)
+- [x] Order/subscription confirmation page (PaymentSuccess)
+- [x] Write payment-related unit tests (15 tests passing)

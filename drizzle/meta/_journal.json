@@ -15,6 +15,13 @@
       "when": 1774428404512,
       "tag": "0001_right_stranger",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1774437679760,
+      "tag": "0002_vengeful_red_ghost",
+      "breakpoints": true
     }
   ]
 }
