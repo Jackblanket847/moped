@@ -57,3 +57,5 @@
 - [x] Upload Darius Smith photo to S3 and update imageUrl in database
 - [x] Upload Styls Nelson photo to S3 and update imageUrl in database
 - [x] Upload Shawn Davis photo to S3 and update imageUrl in database
+- [x] Upload Antwoine Adams photo to S3 and update imageUrl in database
+- [x] Upload Rafael Searcy photo to S3 and update imageUrl in database
