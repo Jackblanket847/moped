@@ -56,3 +56,4 @@
 ## Team Photos
 - [x] Upload Darius Smith photo to S3 and update imageUrl in database
 - [x] Upload Styls Nelson photo to S3 and update imageUrl in database
+- [x] Upload Shawn Davis photo to S3 and update imageUrl in database
