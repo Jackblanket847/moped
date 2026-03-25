@@ -49,3 +49,6 @@
 - [x] Checkout flow with Stripe redirect (hosted checkout)
 - [x] Order/subscription confirmation page (PaymentSuccess)
 - [x] Write payment-related unit tests (15 tests passing)
+
+## Bug Fixes
+- [x] Fix TRPCClientError "Failed to fetch" on homepage for admin user

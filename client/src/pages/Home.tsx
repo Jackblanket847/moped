@@ -3,7 +3,7 @@
  * Composes all sections: Hero, About, Portfolio, Team, News, Contact, Footer
  * Triggers DB seed on first load; shows MediaManager for admins
  */
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { HardDrive } from "lucide-react";
 import { trpc } from "@/lib/trpc";
 import { useAuth } from "@/_core/hooks/useAuth";
@@ -32,9 +32,11 @@ export default function Home() {
     onError: () => {/* silent — seed is idempotent, errors are non-critical */},
   });
 
-  // Auto-seed on first admin load
+  // Auto-seed on first admin load — use a ref guard so it only fires once
+  const seededRef = useRef(false);
   useEffect(() => {
-    if (isAdmin && !seed.isPending && !seed.isSuccess) {
+    if (isAdmin && !seededRef.current) {
+      seededRef.current = true;
       seed.mutate();
     }
   }, [isAdmin]);
