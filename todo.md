@@ -52,3 +52,7 @@
 
 ## Bug Fixes
 - [x] Fix TRPCClientError "Failed to fetch" on homepage for admin user
+
+## Team Photos
+- [x] Upload Darius Smith photo to S3 and update imageUrl in database
+- [x] Upload Styls Nelson photo to S3 and update imageUrl in database

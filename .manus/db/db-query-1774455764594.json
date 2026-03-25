@@ -1,0 +1,9 @@
+{
+  "query": "UPDATE team_members SET imageUrl = 'https://d2xsxph8kpxj0f.cloudfront.net/310519663474704981/VfTgQF4EB6DsavPZKxzRrr/darius-smith_3c4d2270.png' WHERE name = 'Darius Smith';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway05.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3g2o1ttMXJUZpNV.bc48ff6f1d4a --database VfTgQF4EB6DsavPZKxzRrr --execute UPDATE team_members SET imageUrl = 'https://d2xsxph8kpxj0f.cloudfront.net/310519663474704981/VfTgQF4EB6DsavPZKxzRrr/darius-smith_3c4d2270.png' WHERE name = 'Darius Smith';",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 153
+}

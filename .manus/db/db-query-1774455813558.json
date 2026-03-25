@@ -1,0 +1,15 @@
+{
+  "query": "UPDATE team_members SET imageUrl = 'https://d2xsxph8kpxj0f.cloudfront.net/310519663474704981/VfTgQF4EB6DsavPZKxzRrr/styls-nelson_6da28584.png' WHERE name = 'Styls Nelson';\nSELECT id, name, imageUrl FROM team_members WHERE name = 'Styls Nelson';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway05.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3g2o1ttMXJUZpNV.bc48ff6f1d4a --database VfTgQF4EB6DsavPZKxzRrr --execute UPDATE team_members SET imageUrl = 'https://d2xsxph8kpxj0f.cloudfront.net/310519663474704981/VfTgQF4EB6DsavPZKxzRrr/styls-nelson_6da28584.png' WHERE name = 'Styls Nelson';\nSELECT id, name, imageUrl FROM team_members WHERE name = 'Styls Nelson';",
+  "rows": [
+    {
+      "id": "2",
+      "name": "Styls Nelson",
+      "imageUrl": "https://d2xsxph8kpxj0f.cloudfront.net/310519663474704981/VfTgQF4EB6DsavPZKxzRrr/styls-nelson_6da28584.png"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\timageUrl\n2\tStyls Nelson\thttps://d2xsxph8kpxj0f.cloudfront.net/310519663474704981/VfTgQF4EB6DsavPZKxzRrr/styls-nelson_6da28584.png\n",
+  "stderr": "",
+  "execution_time_ms": 70
+}
