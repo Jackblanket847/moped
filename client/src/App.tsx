@@ -8,6 +8,7 @@ import Home from "./pages/Home";
 import Pricing from "./pages/Pricing";
 import PaymentSuccess from "./pages/PaymentSuccess";
 import Orders from "./pages/Orders";
+import TCC from "./pages/TCC";
 
 function Router() {
   return (
@@ -16,6 +17,7 @@ function Router() {
       <Route path="/pricing" component={Pricing} />
       <Route path="/payment/success" component={PaymentSuccess} />
       <Route path="/orders" component={Orders} />
+      <Route path="/tcc" component={TCC} />
       <Route path="/404" component={NotFound} />
       <Route component={NotFound} />
     </Switch>

@@ -72,3 +72,17 @@
 - [x] Generate MOPED.app background: open road trail, community on the move
 - [x] Generate Contact/Footer background: Montgomery arrival, community gathering
 - [x] Upload all images to S3 CDN and apply as section backgrounds
+
+## TCC Dedicated Page & Distance Tracker
+- [x] Extend DB schema: tcc_applications table (name, email, phone, address, income, household, message, status)
+- [x] Extend DB schema: distance_tracker table (id, miles_traveled, updated_at, updated_by)
+- [x] tRPC router: submit TCC application, list applications (admin), update status
+- [x] tRPC router: get distance tracker, increment miles (admin), reset
+- [x] /tcc page: Rental Pipeline Services narrative section
+- [x] /tcc page: Eligibility criteria section
+- [x] /tcc page: Community application form (wired to DB)
+- [x] /tcc page: Selma-to-Montgomery 54-mile interactive distance tracker widget
+- [x] Add /tcc route to App.tsx
+- [x] Add TCC nav link to Navbar
+- [x] Admin controls for distance tracker (increment/reset, admin-only)
+- [x] Write vitest tests for TCC routers (11 tests passing)

@@ -3,6 +3,7 @@ import { getSessionCookieOptions } from "./_core/cookies";
 import { systemRouter } from "./_core/systemRouter";
 import { adminProcedure, publicProcedure, protectedProcedure, router } from "./_core/trpc";
 import { paymentRouter } from "./routers/payment";
+import { tccRouter } from "./routers/tcc";
 import { getDb } from "./db";
 import { notifyOwner } from "./_core/notification";
 import { storagePut, storageGet } from "./storage";
@@ -445,6 +446,7 @@ export const appRouter = router({
   contact: contactRouter,
   seed: seedRouter,
   payment: paymentRouter,
+  tcc: tccRouter,
 });
 
 export type AppRouter = typeof appRouter;

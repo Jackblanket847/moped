@@ -18,6 +18,11 @@ const navLinks = [
   { label: "Contact", href: "#contact" },
 ];
 
+const pageLinks = [
+  { label: "TCC", href: "/tcc" },
+  { label: "Pricing", href: "/pricing" },
+];
+
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -100,6 +105,11 @@ export default function Navbar() {
                 </button>
               )}
 
+              <Link href="/tcc">
+                <span className="font-label text-white/80 hover:text-[#C9A84C] text-xs tracking-[0.12em] uppercase transition-colors duration-200 cursor-pointer">
+                  TCC
+                </span>
+              </Link>
               <Link href="/pricing">
                 <span className="font-label text-white/80 hover:text-[#C9A84C] text-xs tracking-[0.12em] uppercase transition-colors duration-200 cursor-pointer">
                   Pricing
@@ -156,6 +166,11 @@ export default function Navbar() {
                 {link.label}
               </button>
             ))}
+            <Link href="/tcc">
+              <span className="font-label text-white/80 hover:text-[#C9A84C] text-sm tracking-[0.1em] uppercase block transition-colors duration-200">
+                TCC
+              </span>
+            </Link>
             <Link href="/pricing">
               <span className="font-label text-white/80 hover:text-[#C9A84C] text-sm tracking-[0.1em] uppercase block transition-colors duration-200">
                 Pricing

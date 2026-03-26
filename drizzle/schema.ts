@@ -163,3 +163,67 @@ export const subscriptions = mysqlTable("subscriptions", {
 
 export type Subscription = typeof subscriptions.$inferSelect;
 export type InsertSubscription = typeof subscriptions.$inferInsert;
+
+// ─── TCC Applications ────────────────────────────────────────────────────────
+
+export const tccApplications = mysqlTable("tcc_applications", {
+  id: int("id").autoincrement().primaryKey(),
+  // Applicant identity
+  firstName: varchar("firstName", { length: 255 }).notNull(),
+  lastName: varchar("lastName", { length: 255 }).notNull(),
+  email: varchar("email", { length: 320 }).notNull(),
+  phone: varchar("phone", { length: 30 }),
+  // Address
+  streetAddress: varchar("streetAddress", { length: 500 }),
+  city: varchar("city", { length: 255 }),
+  state: varchar("state", { length: 100 }),
+  zipCode: varchar("zipCode", { length: 20 }),
+  // Eligibility fields
+  householdSize: int("householdSize"),
+  monthlyIncome: varchar("monthlyIncome", { length: 50 }),
+  currentHousingSituation: mysqlEnum("currentHousingSituation", [
+    "renting",
+    "unhoused",
+    "transitional",
+    "staying_with_family",
+    "other",
+  ]),
+  employmentStatus: mysqlEnum("employmentStatus", [
+    "employed",
+    "self_employed",
+    "unemployed",
+    "student",
+    "retired",
+    "other",
+  ]),
+  // Application narrative
+  communityTies: text("communityTies"),
+  needStatement: text("needStatement"),
+  // Admin fields
+  status: mysqlEnum("status", ["pending", "reviewing", "approved", "declined"]).default("pending").notNull(),
+  adminNotes: text("adminNotes"),
+  reviewedBy: int("reviewedBy"),
+  reviewedAt: timestamp("reviewedAt"),
+  createdAt: timestamp("createdAt").defaultNow().notNull(),
+  updatedAt: timestamp("updatedAt").defaultNow().onUpdateNow().notNull(),
+});
+
+export type TccApplication = typeof tccApplications.$inferSelect;
+export type InsertTccApplication = typeof tccApplications.$inferInsert;
+
+// ─── Distance Tracker ────────────────────────────────────────────────────────
+// Tracks the community's collective "Selma to Montgomery" journey (54 miles total)
+
+export const distanceTracker = mysqlTable("distance_tracker", {
+  id: int("id").autoincrement().primaryKey(),
+  milesTraveled: int("milesTraveled").default(0).notNull(),
+  totalMiles: int("totalMiles").default(54).notNull(), // Selma to Montgomery = 54 miles
+  label: varchar("label", { length: 255 }).default("Selma to Montgomery").notNull(),
+  description: text("description"),
+  lastUpdatedBy: varchar("lastUpdatedBy", { length: 255 }),
+  createdAt: timestamp("createdAt").defaultNow().notNull(),
+  updatedAt: timestamp("updatedAt").defaultNow().onUpdateNow().notNull(),
+});
+
+export type DistanceTracker = typeof distanceTracker.$inferSelect;
+export type InsertDistanceTracker = typeof distanceTracker.$inferInsert;
