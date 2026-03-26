@@ -58,8 +58,15 @@ export default function MopedApp() {
   }, []);
 
   return (
-    <section id="moped-app" ref={sectionRef} className="bg-[#0D2018] py-28 overflow-hidden">
-      <div className="container">
+    <section id="moped-app" ref={sectionRef} className="relative py-28 overflow-hidden">
+      {/* Trail Walk Background */}
+      <div
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: `url('https://d2xsxph8kpxj0f.cloudfront.net/310519663474704981/VfTgQF4EB6DsavPZKxzRrr/tcc-mopedapp-bg-iEm4jacS576FEt7KoDtBvK.webp')` }}
+      />
+      {/* Dark overlay for readability */}
+      <div className="absolute inset-0 bg-[#0D2018]/88" />
+      <div className="container relative z-10">
         {/* Section Label */}
         <div className="flex items-center gap-3 mb-6 fade-up">
           <div className="w-8 h-px bg-[#C9A84C]" />

@@ -55,10 +55,17 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" ref={sectionRef} className="bg-[#1B3A2D] py-28 overflow-hidden">
-      <div className="container">
+    <section id="contact" ref={sectionRef} className="relative py-28 overflow-hidden">
+      {/* TCC Journey Complete Background */}
+      <div
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: `url('https://d2xsxph8kpxj0f.cloudfront.net/310519663474704981/VfTgQF4EB6DsavPZKxzRrr/tcc-contact-bg-YtvUBeKeEhbeWSUEFvBPMw.webp')` }}
+      />
+      {/* Deep forest overlay for readability */}
+      <div className="absolute inset-0 bg-[#1B3A2D]/90" />
+      <div className="container relative z-10">
         {/* Header */}
-        <div className="flex items-center gap-3 mb-6 fade-up">
+        <div className="flex items-center gap-3 mb-6 fade-up relative z-10">
           <div className="w-8 h-px bg-[#C9A84C]" />
           <span className="font-label text-[#C9A84C] text-xs tracking-[0.2em] uppercase">
             Get in Touch
@@ -99,8 +106,8 @@ export default function Contact() {
             {/* Contact image */}
             <div className="relative overflow-hidden h-48">
               <img
-                src="https://d2xsxph8kpxj0f.cloudfront.net/310519663474704981/VfTgQF4EB6DsavPZKxzRrr/moped-contact-EbfWXJPiimcgkXpiTAAFWg.webp"
-                alt="Moped offices"
+                src="https://d2xsxph8kpxj0f.cloudfront.net/310519663474704981/VfTgQF4EB6DsavPZKxzRrr/tcc-hero-bg-89cdANSFHYs9EvfgE9VpCf.webp"
+                alt="TCC Selma to Montgomery trail walk — community in motion"
                 className="w-full h-full object-cover opacity-60"
               />
               <div className="absolute top-0 right-0 w-8 h-8 border-t-2 border-r-2 border-[#C9A84C]" />

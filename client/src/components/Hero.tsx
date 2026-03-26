@@ -38,7 +38,7 @@ export default function Hero() {
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: `url('https://d2xsxph8kpxj0f.cloudfront.net/310519663474704981/VfTgQF4EB6DsavPZKxzRrr/moped-hero-HxiuVwmQXGVxnzoye32hoN.webp')`,
+          backgroundImage: `url('https://d2xsxph8kpxj0f.cloudfront.net/310519663474704981/VfTgQF4EB6DsavPZKxzRrr/tcc-hero-bg-89cdANSFHYs9EvfgE9VpCf.webp')`,
         }}
       />
       {/* Gradient Overlay */}

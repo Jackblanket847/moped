@@ -84,8 +84,8 @@ export default function About() {
           <div className="relative fade-up stagger-2">
             <div className="relative overflow-hidden">
               <img
-                src="https://d2xsxph8kpxj0f.cloudfront.net/310519663474704981/VfTgQF4EB6DsavPZKxzRrr/moped-about-oWXPePMecvqy3WTGJDe4bD.webp"
-                alt="Moped community boardroom"
+                src="https://d2xsxph8kpxj0f.cloudfront.net/310519663474704981/VfTgQF4EB6DsavPZKxzRrr/tcc-about-bg-6FUNatJ77pAbpUBxaAd5T9.webp"
+                alt="Aerial view of the Selma to Montgomery trail walk — TCC community journey"
                 className="w-full object-cover aspect-[4/3]"
               />
               {/* Gold corner accent */}

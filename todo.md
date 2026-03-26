@@ -65,3 +65,10 @@
 - [x] Update About section with Transitional Community Connection narrative
 - [x] Add MOPED.app product section (lightweight + X-Pro vehicle lines)
 - [x] Update database seed: portfolio, news, and about content to match new brand
+
+## Background Images — TCC Trail Walk Theme
+- [x] Generate Hero background: Selma-to-Montgomery trail walk, dawn light, community marching
+- [x] Generate About background: trail path through Alabama countryside, golden hour
+- [x] Generate MOPED.app background: open road trail, community on the move
+- [x] Generate Contact/Footer background: Montgomery arrival, community gathering
+- [x] Upload all images to S3 CDN and apply as section backgrounds
